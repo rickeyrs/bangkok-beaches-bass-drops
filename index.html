@@ -1,0 +1,954 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<meta name="robots" content="noindex, nofollow">
+<title>Bangkok, Beaches, and Bass Drops</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;1,300;1,400&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a single narrow column of dated entries, like a travel journal left open.
+   One warm paper ground, place-coded rules, no cards. Light only, by decision. */
+:root{
+  --paper:#fcf8ec; --plate:#ffffff; --sand:#f3eee0;
+  --rule:#1b1d1b; --hair:#e4ddcc; --hair2:#c9c0aa;
+  --ink:#1b1d1b; --mut:#565a56; --faint:#6e726c; --faint:#6e726e;
+  --accent:#a0351d;
+  --bkk:#2e6b96; --pkt:#a94d22; --edc:#7b4fa8; --air:#8f6a1c; --home:#2f7d5c;
+  --display:Spectral,Georgia,"Times New Roman",serif;
+  --body:"IBM Plex Sans",ui-sans-serif,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);
+  font-size:16px;line-height:1.62;-webkit-text-size-adjust:100%;
+  background-image:radial-gradient(rgba(126,114,92,.04) 1px,transparent 1px);background-size:3px 3px}
+.wrap{max-width:760px;margin:0 auto;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:0 96px}
+h1,h2,h3{font-family:var(--display);font-weight:400;letter-spacing:-.018em;margin:0;text-wrap:balance}
+h1{font-size:min(48px,calc((100vw - 40px) / 15.2));line-height:1.08;white-space:nowrap}
+h2{font-size:clamp(22px,4.4vw,30px);line-height:1.12}
+h3{font-size:20px}
+p{margin:0}
+a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--hair2)}
+a:hover{border-bottom-color:var(--accent);color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.lbl{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut)}
+.num{font-variant-numeric:tabular-nums}
+
+/* masthead */
+.mast{display:flex;justify-content:space-between;align-items:baseline;gap:14px;
+  padding:16px 0 14px;border-bottom:1px solid var(--rule);font-family:var(--mono);
+  font-size:11px;letter-spacing:.05em;color:var(--mut)}
+.mast .mid{letter-spacing:.3em;text-transform:uppercase;color:var(--ink)}
+@media(max-width:520px){.mast .l{display:none}.mast .mid{letter-spacing:.14em}}
+
+/* hero */
+.hero{padding-block:46px 0}
+.kick{font-family:var(--display);font-style:italic;font-size:18px;color:var(--accent);
+  display:flex;align-items:center;gap:14px;margin-bottom:16px}
+.kick::after{content:"";flex:1;height:1px;background:var(--hair2)}
+.lede{color:var(--mut);font-size:18px;max-width:58ch;margin-top:14px}
+.lede b{color:var(--ink);font-weight:500}
+
+/* the live strip */
+.now{margin-top:20px;border-top:2px solid var(--rule);border-bottom:1px solid var(--rule);
+  padding-block:20px;display:grid;gap:18px;grid-template-columns:1fr auto;align-items:center}
+@media(max-width:560px){.now{grid-template-columns:1fr;gap:16px}.clocks{justify-content:space-between}}
+.now .where{font-family:var(--display);font-size:clamp(21px,4.6vw,27px);line-height:1.2}
+.now .where b{font-weight:400;color:var(--accent)}
+.now .sub{font-size:14px;color:var(--mut);margin-top:5px}
+.clocks{display:flex;gap:26px}
+.clock .t{font-family:var(--mono);font-size:clamp(26px,6.4vw,34px);letter-spacing:-.02em;line-height:1.1}
+.clock .p{font-family:var(--mono);font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;
+  color:var(--mut);margin-top:3px}
+.clock .d{font-size:12px;color:var(--mut);margin-top:1px}
+
+/* sections */
+section{margin-top:58px;scroll-margin-top:24px}
+.shead{border-bottom:1px solid var(--rule);padding-bottom:12px;margin-bottom:4px;
+  display:flex;align-items:baseline;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.intro{color:var(--mut);font-size:15.5px;max-width:60ch;margin-top:14px}
+
+/* album */
+.album{margin-top:20px;background:var(--plate);border:1px solid var(--hair);
+  border-left:3px solid var(--pkt);padding:24px 26px}
+.album h3{font-size:23px}
+.album p{color:var(--mut);font-size:15px;margin-top:8px;max-width:56ch}
+.albumlink{display:inline-block;margin-top:16px;font-family:var(--body);font-size:15px;
+  padding:13px 24px;background:var(--ink);color:var(--paper);border:1px solid var(--ink);
+  border-bottom-color:var(--ink);border-radius:2px}
+.albumlink:hover{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+.pending{margin-top:14px;font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--mut);border:1px dashed var(--hair2);padding:11px 14px}
+
+/* postcards */
+.cardlist{margin-top:8px}
+.pcard{border-top:1px solid var(--hair);padding-block:22px}
+.pcard:first-child{border-top:0}
+.pcard .meta{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+.pcard .body{font-family:var(--display);font-size:18px;line-height:1.55;margin-top:9px;max-width:60ch}
+.empty{margin-top:22px;font-family:var(--display);font-style:italic;font-size:18px;color:var(--mut);
+  border-left:2px solid var(--hair2);padding-left:18px;max-width:56ch}
+
+/* the route */
+.day{display:grid;grid-template-columns:86px 1fr;gap:0 22px;border-top:1px solid var(--hair);
+  padding-block:20px}
+.day:first-of-type{border-top:1px solid var(--rule)}
+@media(max-width:520px){.day{grid-template-columns:1fr;gap:8px}}
+.day .dt{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--mut);padding-top:5px;white-space:nowrap}
+.day .dt b{display:block;font-family:var(--display);font-size:27px;letter-spacing:-.02em;
+  color:var(--ink);font-weight:400;line-height:1;margin-bottom:3px;text-transform:none}
+.day h3{font-size:21px}
+.day .det{color:var(--mut);font-size:15px;margin-top:6px;max-width:58ch}
+.day .det b{color:var(--ink);font-weight:500}
+.day .tag{display:inline-block;font-family:var(--mono);font-size:10px;letter-spacing:.14em;
+  text-transform:uppercase;padding:0 0 2px;border-bottom:1px solid;margin-bottom:7px}
+.t-air{color:var(--air);border-color:var(--air)}
+.t-bkk{color:var(--bkk);border-color:var(--bkk)}
+.t-pkt{color:var(--pkt);border-color:var(--pkt)}
+.t-edc{color:var(--edc);border-color:var(--edc)}
+.t-home{color:var(--home);border-color:var(--home)}
+.day.on{background:linear-gradient(90deg,rgba(160,53,29,.05),transparent 62%)}
+.day.on .dt b{color:var(--accent)}
+.day.past{opacity:.52}
+
+/* stays */
+.stay{border-top:1px solid var(--hair);padding-block:24px}
+.stay:first-of-type{border-top:1px solid var(--rule)}
+.stay .where{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--mut);margin-bottom:6px}
+.stay .ch{font-family:var(--display);font-style:italic;font-size:17px;color:var(--mut);
+  margin-top:10px;max-width:58ch;line-height:1.55}
+.facts{margin:14px 0 0;padding:0;list-style:none;font-size:14.5px;color:var(--mut)}
+.facts li{padding:7px 0;border-bottom:1px solid var(--hair);display:flex;gap:14px;flex-wrap:wrap}
+.facts li:last-child{border-bottom:0}
+.facts .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.11em;text-transform:uppercase;
+  color:var(--faint);min-width:84px;padding-top:3px}
+.facts .v{flex:1;min-width:0;color:var(--ink)}
+.tel{font-family:var(--mono);font-size:14.5px;-webkit-user-select:all;user-select:all}
+
+/* reach */
+.reach{background:var(--plate);border:1px solid var(--hair);padding:24px 26px;margin-top:20px}
+.reach h3{font-size:21px;margin-bottom:4px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0 34px;margin-top:10px}
+.foot{margin-top:74px;border-top:1px solid var(--hair);padding-top:20px;font-size:12.5px;
+  color:var(--mut);line-height:1.7}
+/* full-width banner: Thai flag | EDC owl */
+html,body{overflow-x:clip}
+.hero{padding-top:0}
+.banner{position:relative;width:100vw;margin-left:calc(50% - 50vw);display:grid;grid-template-columns:1fr 1fr;height:clamp(120px,24vw,200px);margin-bottom:38px;border-bottom:1px solid var(--rule)}
+.banner .fl{background:linear-gradient(#A51931 0 16.667%,#F4F5F8 16.667% 33.333%,#2D2A4A 33.333% 66.667%,#F4F5F8 66.667% 83.333%,#A51931 83.333% 100%)}
+.banner .ed{background:radial-gradient(ellipse at 50% 55%,#2a0d52 0%,#12032a 58%,#07010f 100%);display:flex;justify-content:center;align-items:center;overflow:hidden}
+.banner .ed img{height:100%;width:auto;display:block;-webkit-mask-image:radial-gradient(ellipse 50% 50% at center,#000 64%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at center,#000 64%,transparent 100%)}
+.banner .cap{position:absolute;bottom:10px;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);background:rgba(252,248,236,.94);padding:4px 8px;line-height:1.3;white-space:nowrap}
+.banner .cap.l{left:max(12px,calc(50vw - 368px))}
+.banner .cap.r{right:max(12px,calc(50vw - 368px))}
+@media(max-width:480px){.banner .cap{font-size:8.5px;letter-spacing:.08em;padding:3px 6px}}
+
+/* flight bar, as on the trip website */
+.bookends{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:34px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.be{padding:clamp(14px,1.75vw,20px) clamp(10px,1.6vw,20px) clamp(15px,1.85vw,22px);border-right:1px solid var(--hair);min-width:0}
+.be:first-child{padding-left:0}
+.be:last-child{border-right:0}
+.be .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--mut);white-space:nowrap;overflow:hidden}
+.be .v{font-family:var(--display);font-size:clamp(15px,2.3vw,19.5px);margin-top:6px;letter-spacing:-.016em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.be .n{font-size:12.5px;color:var(--mut);margin-top:4px;line-height:1.42}
+@media(max-width:640px){.bookends{grid-template-columns:1fr 1fr}.be{padding:15px 12px 15px 0;border-bottom:1px solid var(--hair)}.be:nth-child(2){border-right:0}.be:nth-child(3){padding-left:0}.be:nth-child(n+3){border-bottom:0}.be:nth-child(odd){padding-left:0}.be:nth-child(even){padding-left:14px}}
+.be .k{display:flex;align-items:center;gap:6px}
+.be .k .pl{width:17px;height:17px;flex:none;color:var(--accent)}
+.be .k span{overflow:hidden;text-overflow:ellipsis}
+.be .d{font-size:12px;color:var(--mut);margin-top:8px;padding-top:7px;border-top:1px dotted var(--hair2);line-height:1.45}
+.be .d b{color:var(--ink);font-weight:500;font-family:var(--mono);font-size:11.5px}
+.legs{margin-top:16px;background:var(--plate);border:1px solid var(--hair);padding:16px 20px 8px}
+.legs .lh{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+.legs .lg{font-family:var(--display);font-style:italic;font-size:16px;color:var(--accent);margin-top:12px}
+.leg{display:grid;grid-template-columns:62px 1fr;gap:0 12px;padding:9px 0;border-bottom:1px dotted var(--hair2)}
+.leg:last-child{border-bottom:0}
+.leg .fn{font-family:var(--mono);font-size:13px;font-weight:500;color:var(--ink);padding-top:1px}
+.leg .rt{font-size:14px;color:var(--mut);line-height:1.5}
+.leg .rt b{color:var(--ink);font-weight:500}
+.leg .mt{font-family:var(--mono);font-size:11.5px;color:var(--faint);margin-top:2px}
+.leg .lo{font-size:13px;color:var(--ink);margin-top:5px;padding-left:10px;border-left:2px solid var(--hair2)}
+.barnote{font-size:12.5px;color:var(--mut);margin-top:9px}
+
+/* timed rows inside a day */
+.sched{list-style:none;margin:10px 0 0;padding:0}
+.sched li{display:grid;grid-template-columns:96px 1fr;gap:2px 16px;padding:9px 0;border-top:1px dotted var(--hair2)}
+.sched li:first-child{border-top:0;padding-top:4px}
+.sched .tm{font-family:var(--mono);font-size:13px;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1.45}
+.sched .tm small{display:block;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.sched .tx{font-size:15px;color:var(--mut);line-height:1.55}
+.sched .tx b{color:var(--ink);font-weight:500}
+.sched .ca{display:block;font-family:var(--mono);font-size:11.5px;color:var(--faint);margin-top:2px}
+@media(max-width:520px){.sched li{grid-template-columns:78px 1fr;gap:2px 12px}}
+/* section nav and open/close sections */
+.snav{position:sticky;top:0;z-index:30;background:var(--paper);display:flex;align-items:center;gap:2px;
+  overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch;scrollbar-width:none;
+  margin:0 calc(-1 * max(16px,env(safe-area-inset-left,0px)));padding:7px max(16px,env(safe-area-inset-left,0px));
+  border-bottom:1px solid var(--rule);box-shadow:0 6px 10px -10px rgba(27,29,27,.35)}
+.snav::-webkit-scrollbar{display:none}
+.snav a,.snav .all{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);
+  padding:8px 10px;border:0;border-radius:2px;flex:none}
+.snav a:hover,.snav .all:hover{color:var(--accent)}
+.snav a.cur{color:var(--ink);background:var(--sand)}
+.snav .all{margin-left:auto;background:none;cursor:pointer;color:var(--accent);border:1px solid var(--hair2)}
+section{margin-top:26px;scroll-margin-top:64px}
+.shead{align-items:center}
+.stog{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:12px;width:100%;
+  font-family:var(--display);color:var(--ink)}
+.stog .chev{flex:none;width:28px;height:28px;border:1px solid var(--hair2);border-radius:50%;display:grid;place-items:center;
+  font-family:var(--mono);font-size:14px;color:var(--accent);transition:transform .15s}
+.stog[aria-expanded="true"] .chev{transform:rotate(90deg)}
+.shead h2{flex:1;min-width:0}
+.sbody{padding-top:2px}
+.dtog{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;font-family:var(--display);font-size:21px;color:var(--ink)}
+.dtog .cnt{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.daytools{margin-top:14px}
+.daytools button{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);
+  background:none;border:1px solid var(--hair2);padding:8px 12px;border-radius:2px;cursor:pointer}
+@media print{.snav{display:none}.sbody[hidden],.sched[hidden]{display:block!important}}
+/* calmer hero strip */
+.now{margin-top:30px;padding-block:24px;gap:30px;border-top-width:1px}
+.now .sub{margin-top:8px}
+.clocks{gap:0}
+.clock{padding:0 28px;border-left:1px solid var(--hair)}
+.clock:first-child{padding-left:0;border-left:0}
+.clock:last-child{padding-right:0}
+.clock .p{margin-top:7px}
+.clock .p .d{font-family:var(--body);font-size:12px;letter-spacing:0;text-transform:none;margin:0;color:var(--mut)}
+.clock .p .d:not(:empty)::before{content:" \00b7  "}
+.hero .lede{margin-top:30px}
+@media(max-width:560px){.now{gap:20px}.clocks{border-top:1px solid var(--hair);padding-top:18px}.clock{flex:1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.banner{margin-bottom:0}
+.snav+.hero{padding-top:36px}
+.fest-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin-top:18px}
+.fest-links a{display:flex;align-items:center;gap:14px;min-width:0;padding:14px 16px;border:1px solid var(--hair);border-radius:12px;background:var(--plate);color:var(--ink);text-decoration:none}
+.fest-links a:hover{border-color:var(--edc)}
+.fest-links .ic{flex:none;width:44px;height:44px;border-radius:50%;background:var(--edc);display:grid;place-items:center}
+.fest-links .ic svg{width:18px;height:18px;fill:#fff}
+.fest-links .tx{min-width:0}
+.fest-links b{display:block;font-size:16px}
+.fest-links small{display:block;color:var(--mut);font-size:13px;line-height:1.35;margin-top:2px}
+.lede,.intro,.album p,.pcard .body,.empty,.day .det,.stay .ch{max-width:none}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=DM+Mono:wght@400&display=swap">
+<style>
+/* Direction 5 — Beach to Bass: Andaman Postcard light page in Night Market type. Saffron highlights, light all the way down, larger reading sizes for older eyes. */
+:root{
+  --paper:#f2f8f9; --plate:#ffffff; --sand:#e0f0f2;
+  --rule:#0b3b47; --hair:#d3e6e9; --hair2:#a8ccd2;
+  --ink:#0b2a33; --mut:#3d5a62; --faint:#566f76;
+  --accent:#0a7684; --sun:#ffc93c; --sunwash:#fff4d1;
+  --mailred:#d1432b; --mailblue:#1f5fa8;
+  --bkk:#1f5fa8; --pkt:#b8431c; --edc:#7a3fb0; --air:#7f5c00; --home:#1d7a52;
+  --display:"DM Serif Display",Georgia,serif;
+  --body:Figtree,ui-sans-serif,-apple-system,"Segoe UI",sans-serif;
+  --mono:"DM Mono",ui-monospace,Menlo,monospace;
+  --radius:16px; --shadow:0 1px 2px rgba(11,42,51,.06),0 8px 24px -12px rgba(11,42,51,.18);
+}
+body{background-image:none}
+h1,h2,h3{font-weight:400;letter-spacing:-.01em}
+h1{white-space:normal;font-size:clamp(46px,10vw,84px);line-height:.98}
+h2{font-size:clamp(28px,5.6vw,38px)}
+h3{font-size:23px}
+a{border-bottom-color:var(--hair2)}
+a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.kick{font-family:var(--display);font-style:italic;font-size:20px;color:var(--accent)}
+.kick::after{height:2px;background:var(--sun)}
+.lede b{font-weight:600;box-shadow:inset 0 -.38em 0 var(--sun)}
+
+.banner{border-bottom:0}
+.banner .cap{background:#fff;color:var(--ink);border-radius:999px;padding:4px 10px}
+
+.snav{background:rgba(242,248,249,.96);border-bottom:1px solid var(--hair);box-shadow:none;gap:4px}
+.snav a,.snav .all{border-radius:999px;font-family:var(--body);font-size:13px;font-weight:500;letter-spacing:0;text-transform:none;padding:8px 14px}
+.snav a.cur{background:var(--accent);color:#fff}
+.snav .all{border-color:var(--accent);color:var(--accent)}
+.snav .all:hover{background:var(--accent);color:#fff}
+
+.now{background:var(--plate);border:0;border-radius:var(--radius);padding:24px 26px;box-shadow:var(--shadow)}
+.now .where{font-size:clamp(23px,4.8vw,30px)}
+.now .where b{color:var(--accent)}
+.clock{border-left-color:var(--hair)}
+.clock .t{color:var(--ink)}
+@media(max-width:560px){.clocks{border-top-color:var(--hair)}}
+
+.bookends{border:0;background:var(--plate);border-radius:var(--radius);box-shadow:var(--shadow);padding:0 20px}
+.be{border-right-color:var(--hair)}
+.be .k .pl{color:var(--accent)}
+.be .v{font-family:var(--display);font-size:clamp(17px,2.6vw,22px)}
+.legs{border:0;border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 24px 10px}
+.legs .lg{font-family:var(--display);color:var(--accent);font-size:19px}
+.leg .fn{color:var(--accent)}
+.leg .lo{border-left-color:var(--sun)}
+
+section{margin-top:40px}
+.shead{border-bottom:0;padding-bottom:6px}
+.stog .chev{border:0;background:var(--sunwash);color:var(--ink)}
+.stog[aria-expanded="true"] .chev{background:var(--sun)}
+.lbl{color:var(--accent)}
+
+.album{background:var(--sunwash);border:0;border-radius:var(--radius);padding:28px}
+.album h3{font-size:28px}
+.album p{color:#4a4126}
+.albumlink{background:var(--accent);border-color:var(--accent);color:#fff;border-radius:999px;font-weight:600;padding:13px 26px}
+.albumlink:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+
+/* postcards: airmail edge + stamp */
+.cardlist{display:grid;gap:18px;margin-top:18px}
+.pcard,.empty{position:relative;background:var(--plate);border:0;border-radius:6px;box-shadow:var(--shadow);
+  padding:26px 26px 24px;border-top:6px solid transparent;
+  border-image:repeating-linear-gradient(135deg,var(--mailred) 0 14px,#fff 14px 22px,var(--mailblue) 22px 36px,#fff 36px 44px) 6 0 0 0}
+.pcard:first-child{border-top:6px solid transparent}
+.pcard::after,.empty::after{content:"AIR MAIL";position:absolute;top:18px;right:18px;font-family:var(--mono);font-size:10px;letter-spacing:.16em;
+  color:var(--mailred);border:1.5px dashed var(--mailred);padding:10px 8px;transform:rotate(4deg);opacity:.85}
+.pcard .meta{padding-right:96px}
+.pcard .body{font-family:var(--display);font-size:21px;line-height:1.45}
+.empty{font-family:var(--display);font-style:italic;font-size:20px;color:var(--mut);padding-right:110px;margin-top:18px}
+
+.day{background:var(--plate);border:0;border-radius:12px;padding:20px 22px;margin-top:10px;box-shadow:var(--shadow)}
+.day:first-of-type{border-top:0}
+.day .dt b{font-family:var(--display);font-size:34px}
+.day h3,.dtog{font-family:var(--display);font-size:22px}
+.day .tag{border:0;padding:3px 10px;border-radius:999px;background:var(--sand);font-weight:500}
+.day.on{background:var(--sunwash);box-shadow:0 0 0 2px var(--sun)}
+.day.on .dt b{color:var(--ink)}
+.sched li{border-top-color:var(--hair)}
+.dtog .cnt{color:var(--accent)}
+.daytools button{border-radius:999px;color:var(--accent);border-color:var(--accent)}
+
+.stay{background:var(--plate);border:0;border-radius:var(--radius);box-shadow:var(--shadow);padding:24px 26px;margin-top:16px}
+.stay:first-of-type{border-top:0}
+.stay .where{color:var(--accent)}
+.stay h3{font-size:27px}
+.stay .ch{font-family:var(--body);font-style:normal;font-size:16px}
+.facts li{border-bottom-color:var(--hair)}
+
+.reach{border:0;border-radius:var(--radius);box-shadow:var(--shadow)}
+.fest-links a{border:0;border-radius:var(--radius);box-shadow:var(--shadow)}
+.fest-links a:hover{box-shadow:0 0 0 2px var(--edc)}
+.foot{border-top-color:var(--hair)}
+
+/* --- Night Market type + saffron, kept light --- */
+:root{
+  --sun:#ffb020; --sunwash:#fff1cf; --night:#0d0f14;
+  --display:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif;
+  --body:Manrope,ui-sans-serif,-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+}
+h1,h2,h3{font-weight:700;text-transform:uppercase;letter-spacing:.01em}
+h1{font-weight:800;font-size:clamp(52px,12.5vw,112px);line-height:.88}
+h2{font-size:clamp(32px,6.6vw,46px);line-height:.95}
+h3,.album h3,.stay h3{font-size:30px}
+.day h3,.dtog{font-size:26px}
+.day .dt b{font-weight:800;font-size:42px}
+.kick{font-family:var(--mono);font-style:normal;font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+.kick::after{background:var(--sun)}
+.lede b{box-shadow:inset 0 -.38em 0 rgba(255,176,32,.55)}
+.album p{color:#4a3a12}
+.snav a.cur{background:var(--sun);color:var(--night)}
+.stog .chev{background:var(--sunwash);color:var(--night)}
+.stog[aria-expanded="true"] .chev{background:var(--sun)}
+
+/* live strip: light card, saffron top edge */
+.now{border-top:4px solid var(--sun)}
+.now .where{font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:clamp(28px,5.8vw,38px);line-height:1}
+.now .where b{color:var(--accent);font-weight:700}
+.be .v{font-family:var(--display);font-weight:700;font-size:clamp(21px,3vw,27px)}
+.legs .lg{font-family:var(--display);font-style:normal;font-weight:700;text-transform:uppercase;font-size:22px}
+
+/* itinerary chips + today */
+.day .tag{padding:4px 9px;border-radius:3px;color:var(--night)!important}
+.t-air{background:#ffd25e}.t-bkk{background:#5cc8ff}.t-pkt{background:#ff8a55}.t-edc{background:#c79bff}.t-home{background:#5fe0a0}
+.day.on{background:var(--sunwash);box-shadow:0 0 0 2px var(--sun)}
+.day.on .dt b{color:var(--night)}
+
+#edc .fest-links .ic{background:var(--sun)}
+#edc .fest-links .ic svg{fill:var(--night)}
+
+/* reading sizes: everything a step up so nobody has to zoom */
+body{font-size:18px;line-height:1.6}
+.lede{font-size:20px}
+.intro,.album p,.stay .ch,.day .det,.sched .tx{font-size:18px}
+.now .sub,.leg .rt,.facts,.tel,.fest-links small,.leg .lo{font-size:16.5px}
+.barnote,.be .n,.be .d,.foot,.clock .p .d{font-size:15px}
+.pcard .body{font-family:var(--body);font-size:20px;line-height:1.55}
+.empty{font-family:var(--body);font-style:normal;font-size:19px}
+.fest-links b{font-size:18px}
+.albumlink{font-size:17px}
+.sched .tm{font-size:15.5px}
+.leg .fn{font-size:15px}
+.lbl,.leg .mt,.sched .ca,.facts .k,.stay .where,.be .k,.day .dt,.legs .lh,.daytools button,.dtog .cnt{font-size:13px}
+.sched .tm small,.day .tag{font-size:12px}
+.snav a,.snav .all{font-size:15px}
+.clock .p{font-size:12.5px}
+.facts .k{min-width:96px}
+.sched li{grid-template-columns:112px 1fr}
+@media(max-width:520px){.sched li{grid-template-columns:92px 1fr}}
+
+/* compact header: title on one or two balanced lines, content visible without scrolling */
+.banner{height:clamp(64px,12vw,112px)}
+.snav+.hero{padding-top:20px}
+.kick{margin-bottom:10px}
+h1{font-size:clamp(36px,7vw,64px);line-height:1;text-wrap:balance}
+.now{margin-top:18px;padding:18px 22px}
+.hero .lede{margin-top:18px}
+.bookends{margin-top:24px}
+
+/* one-line title, sized to the column width (fallback before the fit script runs) */
+.hero h1{white-space:nowrap;font-size:min(96px,calc((100vw - 40px) / 13));line-height:.95}
+
+/* Night Market slate panels with saffron text: live status, flight bar, flight list, reach card */
+:root{--slate:#172031; --slate2:#222d42; --slateline:#34405a; --slatetext:#f3efe6; --slatemut:#c3c9d4}
+.now,.bookends,.legs,.reach{background:var(--slate);color:var(--slatetext);box-shadow:none;border:0;border-radius:14px}
+.now{border-top:4px solid var(--sun)}
+.now .where{color:var(--sun)}
+.now .where b{color:#fff}
+.now .sub,.clock .p,.clock .p .d{color:var(--slatemut)}
+.clock{border-left-color:var(--slateline)}
+.clock .t{color:var(--sun)}
+@media(max-width:560px){.clocks{border-top-color:var(--slateline)}}
+
+.bookends{padding:4px 22px}
+.be{border-right-color:var(--slateline)}
+.be .k{color:var(--slatemut)}
+.be .k .pl{color:var(--sun)}
+.be .v{color:var(--sun)}
+.be .n{color:var(--slatetext);font-weight:600}
+.be .d{color:var(--slatemut);border-top:1px solid var(--slateline)}
+@media(max-width:640px){.be{border-bottom-color:var(--slateline)}}
+/* flight numbers and key dates: full-size, bold, saffron chips */
+.be .d b{font-family:var(--body);font-size:inherit;font-weight:700;color:var(--night);background:var(--sun);padding:1px 6px;border-radius:4px;white-space:nowrap}
+
+.legs .lh{color:var(--slatemut)}
+.legs .lg{color:var(--sun)}
+.leg{border-bottom:1px solid var(--slateline)}
+.leg .fn{font-family:var(--body);font-weight:700;color:var(--night);background:var(--sun);padding:2px 6px;border-radius:4px;align-self:start;justify-self:start}
+.leg .rt{color:var(--slatemut)}
+.leg .rt b{color:var(--sun);font-weight:700}
+.leg .mt{color:var(--slatemut)}
+.leg .lo{color:var(--slatetext);border-left-color:var(--sun)}
+.leg{grid-template-columns:80px 1fr}
+
+.reach h3{color:var(--sun)}
+.reach,.reach p,.reach .facts{color:var(--slatemut)}
+.reach .facts .v,.reach b{color:var(--slatetext)}
+.reach .facts .k{color:var(--sun)}
+.reach .facts li{border-bottom-color:var(--slateline)}
+.reach a{color:var(--sun);border-bottom-color:var(--sun)}
+.now a:focus-visible,.legs a:focus-visible,.reach a:focus-visible{outline-color:var(--sun)}
+
+/* Night Market panel edge: saffron top stripe, thin slate outline, tight corners */
+.now,.bookends,.legs,.reach{border:1px solid var(--slateline);border-top:3px solid var(--sun);border-radius:4px}
+
+/* flight list group headers as Thai-flag-red labels so they don't blend with the saffron flight chips */
+:root{--thaired:#a51931}
+.legs .lg{display:inline-block;color:#fff;background:var(--thaired);padding:2px 10px;border-radius:4px}
+
+/* menu bar: slate band so it reads as navigation, with breathing room above and below */
+.banner{margin-bottom:16px}
+.snav{background:var(--slate);border-bottom:3px solid var(--sun);padding-block:10px;gap:6px}
+.snav a,.snav .all{color:var(--slatetext);font-size:16px;font-weight:600}
+@media(hover:hover){.snav a:hover{color:var(--sun)}}
+.snav a.cur{background:var(--sun);color:var(--night)}
+.snav .all{color:var(--sun);border-color:var(--sun)}
+.snav .all:hover{background:var(--sun);color:var(--night)}
+.snav a:focus-visible,.snav .all:focus-visible{outline-color:var(--sun)}
+.snav+.hero{padding-top:36px}
+
+/* full-site width: 1200px column with a responsive gutter; nav band and banner captions follow the same edges */
+:root{--gutter:20px}
+@media(min-width:768px){:root{--gutter:40px}}
+.wrap{max-width:1200px;padding-left:max(var(--gutter),env(safe-area-inset-left,0px));padding-right:max(var(--gutter),env(safe-area-inset-right,0px))}
+.snav{margin-inline:calc(50% - 50vw);padding-inline:max(var(--gutter),calc(50vw - 600px + var(--gutter)))}
+.banner .cap.l{left:max(12px,calc(50vw - 600px + var(--gutter)))}
+.banner .cap.r{right:max(12px,calc(50vw - 600px + var(--gutter)))}
+/* long reading text keeps a comfortable line length on wide screens */
+.lede,.intro,.album p,.pcard .body,.empty,.day .det,.stay .ch,.leg .lo,.sched .tx{max-width:72ch}
+.cardlist{grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr))}
+@media(min-width:960px){#stays .sbody{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;align-items:start}}
+.hero h1{font-size:min(128px,calc((100vw - 40px) / 13))}
+
+/* no pale-yellow fills anywhere: album card, today's itinerary row and section toggles go white */
+:root{--sunwash:#ffffff}
+.album{box-shadow:var(--shadow)}
+.album p{color:var(--mut)}
+.stog .chev{box-shadow:inset 0 0 0 1px var(--hair2)}
+
+/* section dividers: a slate rule under each title-and-arrow row */
+.shead{border-bottom:2px solid var(--slate);padding-bottom:12px;margin-bottom:16px}
+section{margin-top:48px}
+
+/* "show/hide every time" toggle in the itinerary: same look as the menu's "Open all" */
+.daytools button{background:var(--slate);color:var(--sun);border:2px solid var(--sun);border-radius:4px;
+  font-family:var(--body);font-size:16px;font-weight:700;letter-spacing:.02em;text-transform:none;padding:10px 18px;min-height:44px;cursor:pointer}
+.daytools button:hover{background:var(--sun);color:var(--night)}
+.daytools button:focus-visible{outline:2px solid var(--slate);outline-offset:2px}
+
+/* taller flag + owl banner */
+.banner{height:clamp(88px,16vw,160px)}
+
+/* section arrows filled like Andaman Postcard: pale yellow closed, saffron open (arrows only) */
+.stog .chev{background:#fff4d1;box-shadow:none;border:0;color:var(--ink)}
+.stog[aria-expanded="true"] .chev{background:var(--sun);color:var(--night)}
+
+/* calendar date under each clock's place + weekday line */
+.clock .cd{font-family:var(--body);font-size:16px;font-weight:600;color:var(--slatetext);margin-top:4px;white-space:nowrap}
+
+/* exact Andaman Postcard arrow buttons: DM Mono glyph, #fff4d1 closed, #ffc93c open, navy arrow */
+.stog .chev{font-family:"DM Mono",ui-monospace,Menlo,monospace;background:#fff4d1;color:#0b2a33;border:0;box-shadow:none}
+.stog[aria-expanded="true"] .chev{background:#ffc93c;color:#0b2a33}
+
+/* section arrows: dark slate fill, saffron arrow (open state shown by the arrow turning down) */
+.stog .chev,.stog[aria-expanded="true"] .chev{background:var(--slate);color:var(--sun);border:0;box-shadow:none}
+/* no muted yellow anywhere: intro date marker becomes full saffron instead of a faded wash */
+.lede b{box-shadow:inset 0 -.38em 0 var(--sun)}
+
+/* arrow buttons as rounded squares to match the slate panels */
+.stog .chev{border-radius:4px;width:32px;height:32px}
+
+/* bigger, heavier saffron arrow inside the section buttons */
+.stog .chev{font-family:var(--body);font-size:26px;font-weight:700;line-height:1;-webkit-text-stroke:1px currentColor;padding-bottom:3px}
+
+/* wheels up / wheels down: roomier blocks, notes as bullet lists */
+.be{padding:22px 20px 24px}
+.be .v{margin-top:10px}
+.be .n{margin-top:6px}
+.be ul.d{list-style:none;margin:14px 0 0;padding:12px 0 0;border-top:1px solid var(--slateline);font-size:16px;line-height:1.5}
+.be ul.d li{position:relative;padding-left:16px}
+.be ul.d li+li{margin-top:8px}
+.be ul.d li::before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--sun)}
+@media(max-width:640px){
+  .bookends{grid-template-columns:1fr}
+  .bookends .be{padding:20px 0;border-right:0;border-bottom:1px solid var(--slateline)}
+  .bookends .be:last-child{border-bottom:0}
+}
+
+/* more air between flight-note bullets */
+.be ul.d li+li{margin-top:14px}
+
+/* ===== round 6: shared fixes ===== */
+/* one corner system, no sharp edges: blocks 12px, buttons 8px, chips 6px */
+:root{--r:12px;--rb:8px;--rc:6px}
+.now,.bookends,.legs,.reach,.album,.stay,.pcard,.empty,.day,.fest-links a{border-radius:var(--r)}
+.albumlink,.daytools button,.snav a,.snav .all,.stog .chev{border-radius:var(--rb)}
+.be ul.d b,.leg .fn,.legs .lg,.day .tag,.sched .tx b{border-radius:var(--rc)}
+/* postcards: airmail stripe drawn as a background so the rounded corners hold */
+.pcard,.empty{border-image:none;border-top:0;padding-top:30px;
+  background:repeating-linear-gradient(135deg,var(--mailred) 0 14px,#fff 14px 22px,var(--mailblue) 22px 36px,#fff 36px 44px) top/100% 6px no-repeat,var(--plate)}
+/* shared album button: slate like the rest of the site */
+.albumlink{background:var(--slate);color:#fff;border:2px solid var(--slate);font-weight:700}
+.albumlink:hover{background:var(--sun);border-color:var(--sun);color:var(--night)}
+/* place tags in Thai flag + EDC colours */
+.day .tag{color:#fff!important;font-weight:700;padding:4px 10px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.25)}
+.day .tag.t-air{background:#c9d1dc;color:var(--night)!important}
+.day .tag.t-bkk{background:#7fd14b;color:var(--night)!important}
+.day .tag.t-pkt{background:#00b5e2;color:var(--night)!important}
+.day .tag.t-edc{background:#7b2fbe}
+.day .tag.t-home{background:#c9d1dc;color:var(--night)!important}
+/* every highlighted detail in the itinerary: the same saffron chip as the flight numbers */
+.sched .tx b{background:var(--sun);color:var(--night);font-weight:700;padding:1px 6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.sched .tx a{color:inherit;font-weight:700;border-bottom:2px solid var(--sun);text-decoration:none}
+/* The Hangover Part II: saffron marker like the intro dates */
+.stay .ch em,#edc .intro b{text-decoration:underline;text-decoration-color:var(--sun);text-decoration-thickness:3px;text-underline-offset:4px;text-decoration-skip-ink:none}
+
+/* taller, more prominent flag + owl banner */
+.banner{height:clamp(112px,20vw,208px)}
+/* trip-at-a-glance calendar */
+.cal{margin-top:40px;background:var(--slate);color:#f3efe6;border:1px solid var(--slateline);border-top:3px solid var(--sun);border-radius:var(--r);padding:24px}
+.cal h2{color:#f3efe6;margin-bottom:6px}
+.cal .cal-sub{color:#c3c9d4;font-size:16px;margin:0 0 16px}
+.cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
+.cal-wd{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#c3c9d4;text-align:center;padding-bottom:2px}
+.cal-day{display:flex;flex-direction:column;gap:2px;min-height:96px;padding:8px 10px;border-radius:var(--rb);text-decoration:none;border:0;color:#fff;min-width:0}
+.cal-day:hover{box-shadow:0 0 0 3px var(--sun)}
+.cal-day:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.cal-day.on{box-shadow:0 0 0 3px var(--sun)}
+.cal-n{font-family:var(--display);font-weight:800;font-size:28px;line-height:1}
+.cal-m{font-size:12px;font-weight:600;opacity:.85}
+.cal-h{font-size:14px;font-weight:700;line-height:1.3;margin-top:auto;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cal-empty{border-radius:var(--rb);background:rgba(255,255,255,.04)}
+.cal-day.t-air,.cal-day.t-home{background:#c9d1dc;color:var(--night)}
+.cal-day.t-bkk{background:#7fd14b;color:var(--night)}
+.cal-day.t-pkt{background:#00b5e2;color:var(--night)}
+.cal-day.t-edc{background:#7b2fbe}
+.cal-key{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:16px;font-size:15px;color:#f3efe6}
+.cal-key span{display:inline-flex;align-items:center;gap:8px}
+.cal-key i{width:16px;height:16px;border-radius:4px;display:inline-block}
+@media(max-width:640px){.cal{padding:16px}.cal-grid{gap:4px}.cal-day{min-height:64px;padding:6px}.cal-h{display:none}.cal-n{font-size:22px}}
+
+/* keep a tapped day clear of the sticky menu */
+.day{scroll-margin-top:88px}
+
+/* route lines: origin + arrow on line one, destination on line two */
+.be .n .nw{white-space:nowrap}
+
+/* longer route arrow that fills the width after the departure city */
+.be .n .nw{display:flex;align-items:center;gap:14px}
+.be .n .ar{flex:1;min-width:40px;max-width:160px;height:2px;background:var(--sun);position:relative;margin-right:8px}
+.be .n .ar::after{content:"";position:absolute;right:-2px;top:50%;width:10px;height:10px;border-top:2px solid var(--sun);border-right:2px solid var(--sun);transform:translateY(-50%) rotate(45deg)}
+
+/* menu: a little more room between items, spread evenly on wide screens */
+.snav{gap:8px}
+.snav a,.snav .all{padding:8px 16px}
+@media(min-width:960px){.snav{justify-content:space-between}.snav .all{margin-left:0}}
+/* intro dates: same thin saffron underline as Hangover / EDC */
+.lede b{box-shadow:none;text-decoration:underline;text-decoration-color:var(--sun);text-decoration-thickness:3px;text-underline-offset:4px;text-decoration-skip-ink:none}
+/* wheels up / down: bigger city names, shorter arrow */
+.be .n{font-size:20px;line-height:1.35}
+.be .n .ar{max-width:56px;min-width:28px}
+/* saffron top bars stay straight: square top corners, rounded bottom */
+.now,.bookends,.cal{border-top-left-radius:0;border-top-right-radius:0}
+
+/* menu bar: matching saffron line on top */
+.snav{border-top:3px solid var(--sun)}
+
+/* flight list group labels match the travel-day colour */
+.legs .lg{background:#c9d1dc;color:var(--night)}
+
+/* ===== Option A: one dark slate background per block, no lighter-slate insets ===== */
+/* dark scope: every slate block flips the colour tokens so its text reads light */
+.legs,.album,.day,.stay,.reach,#postcards .sbody,#edc .sbody{
+  --ink:#f3efe6;--mut:#c3c9d4;--faint:#a9b0bc;--plate:var(--slate);--sand:#222d42;
+  --hair:#34405a;--hair2:#4a5670;--accent:#ffb020;--sunwash:var(--slate);--shadow:none;
+  background:var(--slate);color:var(--ink);box-shadow:none;
+  border:1px solid var(--slateline);border-top:3px solid var(--sun);border-radius:var(--r)}
+/* postcards + festival: the slate block is the section body itself */
+#postcards .sbody,#edc .sbody{padding:24px;margin-top:4px}
+/* white cards inside those two blocks get the light tokens back */
+.pcard,.empty,.fest-links a{
+  --ink:#0b2a33;--mut:#3d5a62;--faint:#566f76;--plate:#ffffff;--hair:#d3e6e9;--hair2:#a8ccd2;--accent:#0a7684;
+  color:var(--ink);border:0;box-shadow:var(--shadow-card,0 1px 2px rgba(11,42,51,.06),0 8px 24px -12px rgba(11,42,51,.18))}
+.fest-links a{background:#ffffff}
+.fest-links a:hover{box-shadow:0 0 0 2px var(--sun)}
+/* itinerary: each day is its own slate block */
+.day.on{box-shadow:0 0 0 2px var(--sun)}
+.day.on .dt b{color:var(--sun)}
+/* shared album button: saffron outline that fills saffron on hover */
+.albumlink{background:transparent;color:var(--sun);border:2px solid var(--sun)}
+.albumlink:hover{background:var(--sun);color:var(--night);border-color:var(--sun)}
+
+/* first day / first hotel keep their saffron top bar */
+.day:first-of-type,.stay:first-of-type{border-top:3px solid var(--sun)}
+/* saffron top bars stay straight: square top corners, rounded bottom */
+.legs,.album,.day,.stay,.reach,#postcards .sbody,#edc .sbody{border-top-left-radius:0;border-top-right-radius:0}
+</style>
+
+<div class="wrap">
+
+<div class="banner"><div class="fl" role="img" aria-label="Flag of Thailand"></div><div class="ed"><img src="data:image/jpeg;base64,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" alt="EDC Thailand owl artwork"></div></div>
+<nav class="snav" aria-label="Sections"><a href="#flights">Flights</a><a href="#photos">Photos</a><a href="#postcards">Postcards</a><a href="#route">Day by day</a><a href="#stays">Hotels</a><a href="#edc">Festival</a><a href="#reach">Reach them</a><button type="button" class="all" id="openAll" aria-pressed="false">Open all</button></nav>
+
+
+<div class="hero">
+  <p class="kick">Thirteen nights &middot; December 2026</p>
+  <h1>Bangkok, Beaches &amp; Bass Drops</h1>
+<div class="now">
+    <div>
+      <div class="where" id="nowWhere">Loading&hellip;</div>
+      <div class="sub" id="nowSub"></div>
+    </div>
+    <div class="clocks">
+      <div class="clock"><div class="t num" id="clkHome">&mdash;</div><div class="p">California<span class="d" id="dayHome"></span></div><div class="cd" id="dateHome"></div></div>
+      <div class="clock"><div class="t num" id="clkThai">&mdash;</div><div class="p">Thailand<span class="d" id="dayThai"></span></div><div class="cd" id="dateThai"></div></div>
+    </div>
+  </div>
+  <p class="lede">Rickey and Ashley fly out of San Francisco on <b>Sunday, December 6</b> and land back in San Francisco on <b>Monday, December 21</b>. Bangkok first, then six nights on an empty beach in the north of Phuket, then three nights of a music festival at the other end of the island. This page is where you can see where they are, what is happening that day, and whatever they have sent back.</p>
+</div>
+
+<div class="bookends"><div class="be"><div class="k"><svg class="pl" viewBox="0 0 24 24" aria-label="Plane taking off" role="img"><path fill="currentColor" d="M2.5 19h19v2h-19v-2zm19.57-9.36c-.21-.8-1.04-1.28-1.84-1.06L14.92 10l-6.9-6.43-1.93.51 4.14 7.17-4.97 1.33-1.97-1.54-1.45.39 2.59 4.49L21 11.49c.81-.23 1.28-1.05 1.07-1.85z"/></svg><span>Wheels up</span></div><div class="v">10:55pm &middot; Dec 6</div><div class="n"><span class="nw">San Francisco<span class="ar" role="img" aria-label="to"></span></span><br>Hong Kong</div><ul class="d"><li><b>CX873</b> &middot; 15 hr 25 min</li><li>Lands Hong Kong 6:20am <b>Tue Dec 8</b></li><li>Monday Dec 7 is lost to the date line</li></ul></div><div class="be"><div class="k"><svg class="pl" viewBox="0 0 24 24" aria-label="Plane landing" role="img"><path fill="currentColor" d="M2.5 19h19v2h-19v-2zm7.18-5.73l4.35 1.16 5.31 1.42c.8.21 1.62-.26 1.84-1.06.21-.8-.26-1.62-1.06-1.84l-5.31-1.42-2.76-9.02L10.12 2v8.28L5.15 8.95l-.93-2.32-1.45-.39v5.17l1.6.43 5.31 1.43z"/></svg><span>Wheels down</span></div><div class="v">10:35am &middot; Dec 8</div><div class="n"><span class="nw">Hong Kong<span class="ar" role="img" aria-label="to"></span></span><br>Bangkok</div><ul class="d"><li>2 hr 10 min in Hong Kong</li><li>Then <b>CX705</b> &middot; 3 hr 5 min</li><li>About 20 hr 40 min from San Francisco</li></ul></div><div class="be"><div class="k"><svg class="pl" viewBox="0 0 24 24" aria-label="Plane taking off" role="img"><path fill="currentColor" d="M2.5 19h19v2h-19v-2zm19.57-9.36c-.21-.8-1.04-1.28-1.84-1.06L14.92 10l-6.9-6.43-1.93.51 4.14 7.17-4.97 1.33-1.97-1.54-1.45.39 2.59 4.49L21 11.49c.81-.23 1.28-1.05 1.07-1.85z"/></svg><span>Heading home</span></div><div class="v">6:50pm &middot; Dec 21</div><div class="n"><span class="nw">Phuket<span class="ar" role="img" aria-label="to"></span></span><br>Hong Kong</div><ul class="d"><li><b>CX778</b> to Hong Kong &middot; 3 hr 35 min</li><li>Lands 11:25pm</li><li>Hong Kong is 1 hour ahead of Phuket</li></ul></div><div class="be"><div class="k"><svg class="pl" viewBox="0 0 24 24" aria-label="Plane landing" role="img"><path fill="currentColor" d="M2.5 19h19v2h-19v-2zm7.18-5.73l4.35 1.16 5.31 1.42c.8.21 1.62-.26 1.84-1.06.21-.8-.26-1.62-1.06-1.84l-5.31-1.42-2.76-9.02L10.12 2v8.28L5.15 8.95l-.93-2.32-1.45-.39v5.17l1.6.43 5.31 1.43z"/></svg><span>Wheels down</span></div><div class="v">9:15pm &middot; Dec 21</div><div class="n"><span class="nw">Hong Kong<span class="ar" role="img" aria-label="to"></span></span><br>San Francisco</div><ul class="d"><li>1 hr 30 min in Hong Kong</li><li>Then <b>CX872</b> at 12:55am Tue Dec 22 &middot; 12 hr 20 min</li><li>Lands Monday, the day before it took off</li><li>About 17 hr 25 min from Phuket</li></ul></div></div>
+<p class="barnote">All times are local to the airport. Thailand is 15 hours ahead of California, Hong Kong 16.</p>
+<div class="cal" id="glance"><h2>The trip at a glance</h2><p class="cal-sub">Tap any day to jump to its full plan.</p><div class="cal-grid"><div class="cal-wd" aria-hidden="true">Sun</div><div class="cal-wd" aria-hidden="true">Mon</div><div class="cal-wd" aria-hidden="true">Tue</div><div class="cal-wd" aria-hidden="true">Wed</div><div class="cal-wd" aria-hidden="true">Thu</div><div class="cal-wd" aria-hidden="true">Fri</div><div class="cal-wd" aria-hidden="true">Sat</div><a class="cal-day t-air" href="#route" data-i="0" data-d="2026-12-06" aria-label="Sun Dec 6, In the air: Wheels up"><span class="cal-n">6</span><span class="cal-m">Dec</span><span class="cal-h">Wheels up</span></a><a class="cal-day t-air" href="#route" data-i="1" data-d="2026-12-07" aria-label="Mon Dec 7, In the air: Somewhere over the Pacific"><span class="cal-n">7</span><span class="cal-m">Dec</span><span class="cal-h">Somewhere over the Pacific</span></a><a class="cal-day t-bkk" href="#route" data-i="2" data-d="2026-12-08" aria-label="Tue Dec 8, Bangkok: Hong Kong, then Bangkok"><span class="cal-n">8</span><span class="cal-m">Dec</span><span class="cal-h">Hong Kong, then Bangkok</span></a><a class="cal-day t-bkk" href="#route" data-i="3" data-d="2026-12-09" aria-label="Wed Dec 9, Bangkok: Bangkok"><span class="cal-n">9</span><span class="cal-m">Dec</span><span class="cal-h">Bangkok</span></a><a class="cal-day t-bkk" href="#route" data-i="4" data-d="2026-12-10" aria-label="Thu Dec 10, Bangkok: Bangkok"><span class="cal-n">10</span><span class="cal-m">Dec</span><span class="cal-h">Bangkok</span></a><a class="cal-day t-pkt" href="#route" data-i="5" data-d="2026-12-11" aria-label="Fri Dec 11, Phuket: Down to Phuket"><span class="cal-n">11</span><span class="cal-m">Dec</span><span class="cal-h">Down to Phuket</span></a><a class="cal-day t-pkt" href="#route" data-i="6" data-d="2026-12-12" aria-label="Sat Dec 12, Phuket: Mai Khao"><span class="cal-n">12</span><span class="cal-m">Dec</span><span class="cal-h">Mai Khao</span></a><a class="cal-day t-pkt" href="#route" data-i="7" data-d="2026-12-13" aria-label="Sun Dec 13, Phuket: Phang Nga Bay"><span class="cal-n">13</span><span class="cal-m">Dec</span><span class="cal-h">Phang Nga Bay</span></a><a class="cal-day t-pkt" href="#route" data-i="8" data-d="2026-12-14" aria-label="Mon Dec 14, Phuket: Mai Khao"><span class="cal-n">14</span><span class="cal-m">Dec</span><span class="cal-h">Mai Khao</span></a><a class="cal-day t-pkt" href="#route" data-i="9" data-d="2026-12-15" aria-label="Tue Dec 15, Phuket: Mai Khao"><span class="cal-n">15</span><span class="cal-m">Dec</span><span class="cal-h">Mai Khao</span></a><a class="cal-day t-pkt" href="#route" data-i="10" data-d="2026-12-16" aria-label="Wed Dec 16, Phuket: Mai Khao"><span class="cal-n">16</span><span class="cal-m">Dec</span><span class="cal-h">Mai Khao</span></a><a class="cal-day t-edc" href="#route" data-i="11" data-d="2026-12-17" aria-label="Thu Dec 17, Bang Tao: Over to Bang Tao"><span class="cal-n">17</span><span class="cal-m">Dec</span><span class="cal-h">Over to Bang Tao</span></a><a class="cal-day t-edc" href="#route" data-i="12" data-d="2026-12-18" aria-label="Fri Dec 18, Bang Tao: EDC Thailand, night one"><span class="cal-n">18</span><span class="cal-m">Dec</span><span class="cal-h">EDC Thailand, night one</span></a><a class="cal-day t-edc" href="#route" data-i="13" data-d="2026-12-19" aria-label="Sat Dec 19, Bang Tao: EDC Thailand, night two"><span class="cal-n">19</span><span class="cal-m">Dec</span><span class="cal-h">EDC Thailand, night two</span></a><a class="cal-day t-edc" href="#route" data-i="14" data-d="2026-12-20" aria-label="Sun Dec 20, Bang Tao: EDC Thailand, night three"><span class="cal-n">20</span><span class="cal-m">Dec</span><span class="cal-h">EDC Thailand, night three</span></a><a class="cal-day t-home" href="#route" data-i="15" data-d="2026-12-21" aria-label="Mon Dec 21, Heading home: The long way home"><span class="cal-n">21</span><span class="cal-m">Dec</span><span class="cal-h">The long way home</span></a><a class="cal-day t-home" href="#route" data-i="16" data-d="2026-12-22" aria-label="Tue Dec 22, Heading home: Home"><span class="cal-n">22</span><span class="cal-m">Dec</span><span class="cal-h">Home</span></a><div class="cal-empty"></div><div class="cal-empty"></div><div class="cal-empty"></div><div class="cal-empty"></div></div><div class="cal-key"><span><i style="background:#c9d1dc"></i>In the air / heading home</span><span><i style="background:#7fd14b"></i>Bangkok</span><span><i style="background:#00b5e2"></i>Phuket</span><span><i style="background:#7b2fbe"></i>Bang Tao</span></div></div>
+<section id="flights">
+  <div class="shead"><h2>Every flight, leg by leg</h2><span class="lbl">5 flights</span></div>
+  <div class="legs"><div class="lg">Going</div><div class="leg"><div class="fn">CX873</div><div class="lb"><div class="rt"><b>10:55pm Sun Dec 6</b> San Francisco (SFO), International Terminal &rarr; <b>6:20am Tue Dec 8</b> Hong Kong (HKG), Terminal 1</div><div class="mt">15 hr 25 min &middot; Boeing 777-300ER &middot; Premium Economy</div><div class="lo">Layover in Hong Kong: 2 hr 10 min. Monday Dec 7 never happens for them; crossing the date line skips it.</div></div></div><div class="leg"><div class="fn">CX705</div><div class="lb"><div class="rt"><b>8:30am Tue Dec 8</b> Hong Kong (HKG) &rarr; <b>10:35am Tue Dec 8</b> Bangkok Suvarnabhumi (BKK)</div><div class="mt">3 hr 5 min &middot; Boeing 777-300</div><div class="lo">Bangkok is 1 hour behind Hong Kong. Gate to gate from San Francisco: about 20 hr 40 min.</div></div></div><div class="lg">Bangkok to Phuket</div><div class="leg"><div class="fn">TG211</div><div class="lb"><div class="rt"><b>1:55pm Fri Dec 11</b> Bangkok Suvarnabhumi (BKK) &rarr; <b>3:25pm Fri Dec 11</b> Phuket (HKT), domestic terminal</div><div class="mt">1 hr 30 min &middot; Thai Airways, domestic</div></div></div><div class="lg">Coming home</div><div class="leg"><div class="fn">CX778</div><div class="lb"><div class="rt"><b>6:50pm Mon Dec 21</b> Phuket (HKT), international terminal &rarr; <b>11:25pm Mon Dec 21</b> Hong Kong (HKG)</div><div class="mt">3 hr 35 min &middot; Airbus A330-300</div><div class="lo">Layover in Hong Kong: 1 hr 30 min. Hong Kong is 1 hour ahead of Phuket.</div></div></div><div class="leg"><div class="fn">CX872</div><div class="lb"><div class="rt"><b>12:55am Tue Dec 22</b> Hong Kong (HKG) &rarr; <b>9:15pm Mon Dec 21</b> San Francisco (SFO), International Terminal</div><div class="mt">12 hr 20 min &middot; Premium Economy</div><div class="lo">Takes off on Tuesday and lands on Monday: the date line gives the day back. About 17 hr 25 min from Phuket.</div></div></div></div>
+</section>
+
+<section id="photos">
+  <div class="shead"><h2>Pictures and video</h2><span class="lbl">Updated as they go</span></div>
+  <div class="album">
+    <h3>The shared album</h3>
+    <p>Everything they shoot goes into one iCloud Shared Album. It opens straight in a browser, with no app or account needed. Since it's an iCloud Shared Album, you can leave a comment or an emoji on any photo or video, and they'll see it.</p>
+    <a class="albumlink" href="https://photos.icloud.com/shared/album/04bM9F_w_N0tExq-NhTl7IJHg" target="_blank" rel="noopener">Open the shared album</a>
+  </div>
+</section>
+
+<section id="postcards">
+  <div class="shead"><h2>Postcards</h2><span class="lbl">Newest first</span></div>
+  <p class="intro">Short notes from the road, in their own words.</p>
+  <div class="cardlist" id="cards">
+    <p class="empty">Nothing yet &mdash; they do not leave until Sunday. The first one will land somewhere over the Pacific.</p>
+  </div>
+</section>
+
+<section id="route">
+  <div class="shead"><h2>The whole trip, hour by hour</h2><span class="lbl">13 nights</span></div>
+  <p class="intro">Every flight, car and check-in in order. Big times are local to where they are; the small grey line under each is the same moment in <b>California</b>. Thailand is <b>15 hours ahead</b> of California, Hong Kong <b>16</b>. Today is marked when the trip is on.</p>
+  <div id="days"></div>
+</section>
+
+<section id="stays">
+  <div class="shead"><h2>Where they sleep</h2></div>
+
+  <div class="stay">
+    <div class="where">Dec 8&ndash;11 &middot; Bangkok</div>
+    <h3>lebua at State Tower</h3>
+    <p class="ch">A tower on the river in Bang Rak with the restaurants stacked on the roof &mdash; the gold dome you have seen in <em>The Hangover Part II</em>. Sky Bar is on the 64th floor of the same building, which means the famous view is an elevator ride from their room.</p>
+    <ul class="facts">
+      <li><span class="k">Address</span><span class="v">1055 Silom Road, Bang Rak, Bangkok 10500</span></li>
+      <li><span class="k">Phone</span><span class="v tel">+66 2 624 9999</span></li>
+      <li><span class="k">Checks in</span><span class="v">2:00pm Tuesday Dec 8, out at noon Friday Dec 11</span></li>
+    </ul>
+  </div>
+
+  <div class="stay">
+    <div class="where">Dec 11&ndash;17 &middot; Phuket, north end</div>
+    <h3>JW Marriott Phuket Resort &amp; Spa</h3>
+    <p class="ch">Mai Khao, the long quiet beach at the top of the island, backing onto a national park. Fifteen minutes from the airport and a world away from the busy south. This is the stretch of the trip with nothing scheduled in it on purpose.</p>
+    <ul class="facts">
+      <li><span class="k">Address</span><span class="v">231 Moo 3, Mai Khao, Thalang, Phuket 83110</span></li>
+      <li><span class="k">Phone</span><span class="v tel">+66 76 338 000</span></li>
+      <li><span class="k">Checks in</span><span class="v">3:00pm Friday Dec 11, out at noon Thursday Dec 17</span></li>
+    </ul>
+  </div>
+
+  <div class="stay">
+    <div class="where">Dec 17&ndash;21 &middot; Bang Tao</div>
+    <h3>Ozone Oasis, Bang Tao</h3>
+    <p class="ch">They move down the coast for the last four nights, to a one-bedroom apartment near the festival grounds, which sit a little over half a mile inland from Bang Tao beach.</p>
+    <ul class="facts">
+      <li><span class="k">Address</span><span class="v">The Ozone Bangtao, 88 Cherngtalay, Thalang, Phuket 83110</span></li>
+      <li><span class="k">Phone</span><span class="v tel">+66 92 475 4984</span></li>
+      <li><span class="k">Checks in</span><span class="v">3:00pm Thursday Dec 17, out by 10:00am Monday Dec 21</span></li>
+    </ul>
+  </div>
+
+  <div class="stay">
+    <div class="where">Dec 21&ndash;22 &middot; San Francisco Airport</div>
+    <h3>The Westin San Francisco Airport</h3>
+    <p class="ch">One night by the airport after landing late, so nobody drives two hours at midnight.</p>
+    <ul class="facts">
+      <li><span class="k">Address</span><span class="v">1 Old Bayshore Highway, Millbrae, CA</span></li>
+      <li><span class="k">Phone</span><span class="v tel">+1 650 692 3500</span></li>
+      <li><span class="k">Checks in</span><span class="v">Monday night Dec 21 after landing, out by noon Tuesday Dec 22</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="edc">
+  <div class="shead"><h2>The festival</h2><span class="lbl">Dec 18&ndash;20</span></div>
+  <p class="intro">If you have not heard of it: <b>EDC</b> is an electronic music festival that runs in Las Vegas, Mexico City, Tokyo and a handful of other cities. The Thailand edition is three nights at Rhythm Park, a purpose-built site in Cherngtalay, a few minutes from where they are staying. Gates are listed for <b>3:00pm</b> each day, and the music runs late. Rickey and Ashley have three-day VIP passes. It is the reason the second half of the trip is where it is.</p>
+  <div class="fest-links">
+    <a href="https://thailand.edc.com/"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7h-2V6.4l-8.3 8.3-1.4-1.4L17.6 5H14V3zM5 5h6v2H5v12h12v-6h2v8H3V5h2z"/></svg></span><span class="tx"><b>EDC Thailand&rsquo;s official site</b><small>The festivalLineup, maps and festival info, as Insomniac posts it.rsquo;s own page, run by Insomniac, for news and updates.</small></span></a>
+    <a href="https://www.youtube.com/watch?v=c7ZgG8GvebM"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="tx"><b>Watch the official trailer</b><small>Insomniac&rsquo;s trailer from the January 2026 edition at the same Rhythm Park. Opens on YouTube.</small></span></a>
+  </div>
+</section>
+
+<section id="reach">
+  <div class="shead"><h2>If you need to reach them</h2></div>
+  <div class="reach">
+    <h3>The time difference is the hard part</h3>
+    <p class="intro" style="margin-top:6px">Thailand runs <b>15 hours ahead</b> of California. When it is <b>9:00am Monday</b> at home it is already <b>midnight Monday night</b> in Phuket. The clocks at the top of this page do the arithmetic for you. Best window to catch them awake: <b>late afternoon or evening California time</b>.</p>
+    <div class="grid2">
+      <ul class="facts">
+        <li><span class="k">Bangkok, Dec 8&ndash;11</span><span class="v tel">+66 2 624 9999</span></li>
+        <li><span class="k">Phuket, Dec 11&ndash;17</span><span class="v tel">+66 76 338 000</span></li>
+        <li><span class="k">Bang Tao, Dec 17&ndash;21</span><span class="v tel">+66 92 475 4984</span></li>
+      </ul>
+      <ul class="facts">
+        <li><span class="k">Emergency</span><span class="v tel">191</span></li>
+        <li><span class="k">Tourist police</span><span class="v tel">1155</span></li>
+      </ul>
+    </div>
+    <p class="intro" style="margin-top:14px;font-size:14px">Ask the operator for the room under <b>Sanchez</b>. Those last two numbers are dialled inside Thailand and are staffed in English.</p>
+  </div>
+</section>
+
+<p class="foot">Times are the scheduled ones and can move. This page is updated from home as word comes in.</p>
+
+</div>
+
+<script>
+(function(){
+  "use strict";
+  // Each leg: [start ISO, end ISO (exclusive), tag, heading, detail]
+  var DAYS = [{"d": "2026-12-06", "tag": "air", "h": "Wheels up", "items": [["7:55pm", "SFO", "", "Aim to be at the <b>SFO International Terminal</b> by now, three hours before an international departure. Cathay Pacific checks them in."], ["10:55pm", "SFO", "", "<b>Cathay Pacific CX873</b> departs San Francisco for Hong Kong. Boeing 777-300ER, Premium Economy. Flight time <b>15 hr 25 min</b>."]]}, {"d": "2026-12-07", "tag": "air", "h": "Somewhere over the Pacific", "items": [["All day", "", "", "Crossing the international date line. Monday, December 7 simply does not happen for them."]]}, {"d": "2026-12-08", "tag": "bkk", "h": "Hong Kong, then Bangkok", "items": [["6:20am", "Hong Kong", "Mon 2:20pm", "<b>CX873</b> lands at <b>Hong Kong, Terminal 1</b>. Connection: <b>2 hr 10 min</b>."], ["8:30am", "Hong Kong", "Mon 4:30pm", "<b>Cathay Pacific CX705</b> departs Hong Kong for Bangkok. Boeing 777-300. About 3 hours."], ["10:35am", "Bangkok", "Mon 7:35pm", "<b>CX705</b> lands at <b>Bangkok Suvarnabhumi (BKK)</b>. A fast-track agent in a blue uniform meets them at the aircraft gate with a sign showing their name, and walks them through immigration, bags and customs."], ["After bags", "Bangkok", "", "Private car, just the two of them, straight to the hotel. Run by Thai Long Stay Management, booked through GetYourGuide."], ["2:00pm", "Bangkok", "Mon 11:00pm", "Official check-in at <b>lebua at State Tower</b>, 1055 Silom Road, Bang Rak. First night on the river."]]}, {"d": "2026-12-09", "tag": "bkk", "h": "Bangkok", "items": [["All day", "", "", "Open day. Temples, the river, and Chinatown after dark. Yaowarat does not really switch on until seven."]]}, {"d": "2026-12-10", "tag": "bkk", "h": "Bangkok", "items": [["All day", "", "", "Open day. Last night in the city."]]}, {"d": "2026-12-11", "tag": "pkt", "h": "Down to Phuket", "items": [["11:00am", "Bangkok", "Thu 8:00pm", "Leave lebua for Suvarnabhumi Airport. Hotel check-out is noon."], ["1:55pm", "Bangkok", "Thu 10:55pm", "<b>Thai Airways TG211</b> departs Bangkok Suvarnabhumi for Phuket. A domestic flight, about 1 hr 30 min."], ["3:25pm", "Phuket", "Fri 12:25am", "<b>TG211</b> lands at <b>Phuket International Airport (HKT)</b>, domestic terminal. After bags, out through <b>Exit Door 1</b>, where the JW Marriott's airport representative waits with the hotel's sign."], ["About 4:00pm", "Phuket", "Fri 1:00am", "About 15 minutes north to <b>JW Marriott Phuket Resort &amp; Spa</b>, 231 Moo 3, Mai Khao. Check-in from 3:00pm."]]}, {"d": "2026-12-12", "tag": "pkt", "h": "Mai Khao", "items": [["All day", "", "", "Beach. Deliberately nothing booked. Breakfast at the resort every morning of the stay."], ["Afternoon", "", "", "Infinity pools with ocean views, and umbrella drinks by the water."]]}, {"d": "2026-12-13", "tag": "pkt", "h": "Phang Nga Bay", "items": [["All day", "", "", "Likely a day trip to <b>Phang Nga Bay</b>, aka James Bond Island. The tour may also canoe around the islands. <a href=\"https://www.google.com/maps/search/?api=1&query=James+Bond+Island+Phang+Nga\" target=\"_blank\" rel=\"noopener\">See where they are headed</a>"], ["Evening", "", "", "Back at the resort: infinity pools with ocean views, and umbrella drinks."]]}, {"d": "2026-12-14", "tag": "pkt", "h": "Mai Khao", "items": [["All day", "", "", "Possible visit to <b>Phuket Elephant Sanctuary</b> in Pa Khlok. <a href=\"https://www.phuketelephantsanctuary.org/\" target=\"_blank\" rel=\"noopener\">The sanctuary's website</a>"], ["Afternoon", "", "", "Infinity pools with ocean views, and umbrella drinks by the water."]]}, {"d": "2026-12-15", "tag": "pkt", "h": "Mai Khao", "items": [["All day", "", "", "Beach."], ["Afternoon", "", "", "Infinity pools with ocean views, and umbrella drinks by the water."]]}, {"d": "2026-12-16", "tag": "pkt", "h": "Mai Khao", "items": [["All day", "", "", "Last quiet day before the loud half of the trip."], ["Afternoon", "", "", "Infinity pools with ocean views, and umbrella drinks by the water."]]}, {"d": "2026-12-17", "tag": "edc", "h": "Over to Bang Tao", "items": [["12:00pm", "Phuket", "Wed 9:00pm", "Check-out at the JW Marriott."], ["Afternoon", "Phuket", "", "About 15 miles (24 km) down the west coast to Bang Tao, 25 to 35 minutes by car."], ["3:00pm", "Phuket", "Thu 12:00am", "Check-in from 3:00pm at <b>Ozone Oasis</b>, The Ozone Bangtao, 88 Cherngtalay, Thalang. Their home for the last four nights."], ["Evening", "Phuket", "", "EDC usually throws an opening beach party the night before the festival. This year's details are not out yet."]]}, {"d": "2026-12-18", "tag": "edc", "h": "EDC Thailand, night one", "items": [["3:00pm", "Phuket", "Fri 12:00am", "Gates listed for <b>3:00pm</b> at <b>Rhythm Park</b>, Bandon-Cherngtalay Road, Bang Tao, a few minutes from the apartment. Music runs late into the night."]]}, {"d": "2026-12-19", "tag": "edc", "h": "EDC Thailand, night two", "items": [["3:00pm", "Phuket", "Sat 12:00am", "Rhythm Park again, gates listed for 3:00pm."]]}, {"d": "2026-12-20", "tag": "edc", "h": "EDC Thailand, night three", "items": [["3:00pm", "Phuket", "Sun 12:00am", "The last night. Gates listed for 3:00pm."]]}, {"d": "2026-12-21", "tag": "home", "h": "The long way home", "items": [["10:00am", "Phuket", "Sun 7:00pm", "Check-out at Ozone Oasis, by 10:00am."], ["2:00pm", "Phuket", "Sun 11:00pm", "Leave for <b>Phuket International Airport</b>, international terminal."], ["6:50pm", "Phuket", "Mon 3:50am", "<b>Cathay Pacific CX778</b> departs Phuket for Hong Kong. Airbus A330-300, 3 hr 35 min."], ["11:25pm", "Hong Kong", "Mon 7:25am", "<b>CX778</b> lands in <b>Hong Kong</b>. Connection: <b>1 hr 30 min</b>."], ["12:55am", "Hong Kong", "Mon 8:55am", "Now Tuesday in Hong Kong. <b>Cathay Pacific CX872</b> departs for San Francisco."], ["9:15pm", "SFO", "", "<b>CX872</b> lands at <b>San Francisco</b>, International Terminal, still Monday, December 21. The date line gives the day back."], ["After bags", "SFO", "", "One night at <b>The Westin San Francisco Airport</b>, 1 Old Bayshore Highway, Millbrae. Check-in from 3:00pm, so the room is ready when they land."]]}, {"d": "2026-12-22", "tag": "home", "h": "Home", "items": [["12:00pm", "SFO", "", "Check-out at the Westin, by noon."], ["Then", "", "", "The drive home to Roseville, about two hours."]]}];
+  var NAMES={air:"In the air",bkk:"Bangkok",pkt:"Phuket",edc:"Bang Tao",home:"Heading home"};
+  function esc(s){return String(s).replace(/[&<>]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;"}[c];});}
+
+  // Today, in Thailand, as a YYYY-MM-DD string. Thailand has no daylight saving (UTC+7).
+  function thaiToday(){
+    var n=new Date();
+    var t=new Date(n.getTime()+(n.getTimezoneOffset()*60000)+(7*3600000));
+    var m=t.getMonth()+1,d=t.getDate();
+    return t.getFullYear()+"-"+(m<10?"0":"")+m+"-"+(d<10?"0":"")+d;
+  }
+  function pretty(iso){
+    var p=iso.split("-"),dt=new Date(Date.UTC(+p[0],+p[1]-1,+p[2]));
+    var W=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],M=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+    return {w:W[dt.getUTCDay()],d:dt.getUTCDate(),m:M[dt.getUTCMonth()]};
+  }
+
+  var today=thaiToday(), html="", current=null, idx=-1;
+  for(var i=0;i<DAYS.length;i++){
+    var r=DAYS[i], p=pretty(r.d);
+    var state = r.d===today ? " on" : (r.d<today ? " past" : "");
+    if(r.d===today){current=r;idx=i;}
+    var rows="";
+    for(var j=0;j<r.items.length;j++){
+      var it=r.items[j];
+      rows+='<li><div class="tm">'+esc(it[0])+(it[1]?'<small>'+esc(it[1])+'</small>':'')+'</div>'+
+        '<div class="tx">'+it[3]+(it[2]?'<span class="ca">California: '+esc(it[2])+'</span>':'')+'</div></li>';
+    }
+    html+='<div class="day'+state+'">'+
+      '<div class="dt"><b>'+p.d+'</b>'+p.w+' '+p.m+'</div>'+
+      '<div><span class="tag t-'+r.tag+'">'+esc(NAMES[r.tag])+'</span>'+
+      '<h3>'+r.h+'</h3><ul class="sched">'+rows+'</ul></div></div>';
+  }
+  document.getElementById("days").innerHTML=html;
+
+  // the live strip
+  var W=document.getElementById("nowWhere"), S=document.getElementById("nowSub");
+  if(current){
+    W.innerHTML="Right now they are <b>"+esc(NAMES[current.tag])+"</b>.";
+    S.innerHTML=current.h+(idx>=2&&idx<=14?" · night "+(idx-1)+" of 13":"");
+  } else if(today < DAYS[0].d){
+    var caD=today; try{caD=new Date().toLocaleDateString("en-CA",{timeZone:"America/Los_Angeles"});}catch(e){}
+    var a=new Date(DAYS[0].d+"T00:00:00Z"), b=new Date(caD+"T00:00:00Z");
+    var n=Math.round((a-b)/86400000);
+    W.innerHTML="They leave in <b>"+n+(n===1?" day":" days")+"</b>.";
+    S.textContent="Wheels up Sunday, December 6.";
+  } else {
+    W.innerHTML="They are <b>home</b>.";
+    S.textContent="Back in Roseville. Scroll down for how it went.";
+  }
+
+  // two clocks. Thailand is UTC+7 year round; California is read from the browser.
+  function two(n){return (n<10?"0":"")+n;}
+  function tick(){
+    var now=new Date();
+    var th=new Date(now.getTime()+(now.getTimezoneOffset()*60000)+(7*3600000));
+    var W=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+    var ca=now; try{ca=new Date(now.toLocaleString("en-US",{timeZone:"America/Los_Angeles"}));}catch(e){}
+    var hh=ca.getHours(), ap=hh>=12?"pm":"am", h12=hh%12; if(h12===0)h12=12;
+    document.getElementById("clkHome").textContent=h12+":"+two(ca.getMinutes())+" "+ap;
+    document.getElementById("dayHome").textContent=W[ca.getDay()];document.getElementById("dateHome").textContent=ca.toLocaleDateString("en-US",{month:"long",day:"numeric"});
+    var th24=th.getHours(), tap=th24>=12?"pm":"am", t12=th24%12; if(t12===0)t12=12;
+    document.getElementById("clkThai").textContent=t12+":"+two(th.getMinutes())+" "+tap;
+    document.getElementById("dayThai").textContent=W[th.getDay()];document.getElementById("dateThai").textContent=th.toLocaleDateString("en-US",{month:"long",day:"numeric"});
+  }
+  tick(); setInterval(tick,20000);
+})();
+</script>
+
+<script>
+(function(){
+  function setOpen(btn, body, open){ btn.setAttribute("aria-expanded", open ? "true" : "false"); body.hidden = !open; }
+  var tripOn = !!document.querySelector("#days .day.on");
+  var secs = document.querySelectorAll(".wrap section[id]"), map = {};
+  for (var i = 0; i < secs.length; i++) {
+    var sec = secs[i], hd = sec.querySelector(".shead"), h2 = hd && hd.querySelector("h2");
+    if (!h2) continue;
+    var body = document.createElement("div"); body.className = "sbody"; body.id = sec.id + "-body";
+    while (hd.nextSibling) body.appendChild(hd.nextSibling);
+    sec.appendChild(body);
+    var btn = document.createElement("button"); btn.type = "button"; btn.className = "stog";
+    btn.setAttribute("aria-controls", body.id);
+    btn.innerHTML = '<span class="chev" aria-hidden="true">&rsaquo;</span><span>' + h2.innerHTML + '</span>';
+    h2.innerHTML = ""; h2.appendChild(btn);
+    setOpen(btn, body, sec.id === "route" && tripOn);
+    (function(b, bd){ b.addEventListener("click", function(){ setOpen(b, bd, b.getAttribute("aria-expanded") !== "true"); }); })(btn, body);
+    map[sec.id] = {btn: btn, body: body};
+  }
+  function openId(id){ var m = map[id]; if (m) setOpen(m.btn, m.body, true); }
+  var links = document.querySelectorAll(".snav a");
+  for (var k = 0; k < links.length; k++) {
+    links[k].addEventListener("click", function(){ openId(this.getAttribute("href").slice(1)); });
+  }
+  if (location.hash) { openId(location.hash.slice(1)); var t = document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView(); }
+  window.addEventListener("hashchange", function(){ openId(location.hash.slice(1)); });
+
+  // each day opens and closes on its own; today starts open
+  var days = document.querySelectorAll("#days .day"), dbtns = [];
+  for (var d = 0; d < days.length; d++) {
+    var h3 = days[d].querySelector("h3"), ul = days[d].querySelector(".sched");
+    if (!h3 || !ul) continue;
+    ul.id = "day-" + d;
+    var n = ul.children.length;
+    var db = document.createElement("button"); db.type = "button"; db.className = "dtog";
+    db.setAttribute("aria-controls", ul.id);
+    db.innerHTML = '<span>' + h3.innerHTML + '</span><span class="cnt">' + (n === 1 ? "1 time" : n + " times") + ' &rsaquo;</span>';
+    h3.innerHTML = ""; h3.appendChild(db);
+    setOpen(db, ul, days[d].className.indexOf(" on") > -1);
+    (function(b, u){ b.addEventListener("click", function(){ setOpen(b, u, b.getAttribute("aria-expanded") !== "true"); }); })(db, ul);
+    dbtns.push([db, ul]);
+  }
+  var routeBody = map.route && map.route.body;
+  if (routeBody && dbtns.length) {
+    var tools = document.createElement("div"); tools.className = "daytools";
+    var tb = document.createElement("button"); tb.type = "button"; tb.textContent = "Show every time";
+    tools.appendChild(tb);
+    var daysEl = document.getElementById("days"); daysEl.parentNode.insertBefore(tools, daysEl);
+    tb.addEventListener("click", function(){
+      var openAll = tb.textContent === "Show every time";
+      for (var q = 0; q < dbtns.length; q++) setOpen(dbtns[q][0], dbtns[q][1], openAll);
+      tb.textContent = openAll ? "Hide the times" : "Show every time";
+    });
+  }
+
+  // open everything / close everything
+  var all = document.getElementById("openAll");
+  if (all) all.addEventListener("click", function(){
+    var open = all.getAttribute("aria-pressed") !== "true";
+    for (var id in map) setOpen(map[id].btn, map[id].body, open);
+    all.setAttribute("aria-pressed", open ? "true" : "false");
+    all.textContent = open ? "Close all" : "Open all";
+  });
+
+  // highlight the section in view
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if (!e.isIntersecting) return;
+        for (var k = 0; k < links.length; k++) links[k].classList.toggle("cur", links[k].getAttribute("href") === "#" + e.target.id);
+      });
+    }, {rootMargin: "-70px 0px -70% 0px"});
+    for (var s = 0; s < secs.length; s++) io.observe(secs[s]);
+  }
+})();
+</script>
+
+<script>
+(function(){
+  var h=document.querySelector('.hero h1');if(!h)return;
+  function fit(){h.style.fontSize='128px';var w=h.parentElement.clientWidth,s=h.scrollWidth;if(s>w)h.style.fontSize=Math.floor(128*w/s)+'px';}
+  fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
+  addEventListener('resize',fit);
+})();
+</script><script>
+(function(){
+  // mark today and open the matching itinerary day when a calendar day is tapped
+  var n=new Date(),t=new Date(n.getTime()+n.getTimezoneOffset()*60000+7*3600000);
+  var iso=t.getFullYear()+"-"+String(t.getMonth()+1).padStart(2,"0")+"-"+String(t.getDate()).padStart(2,"0");
+  var cells=document.querySelectorAll(".cal-day");
+  for(var c=0;c<cells.length;c++){
+    if(cells[c].getAttribute("data-d")===iso)cells[c].classList.add("on");
+    cells[c].addEventListener("click",function(e){
+      var i=+this.getAttribute("data-i"),day=document.querySelectorAll("#days .day")[i];
+      if(!day)return;
+      e.preventDefault();
+      var sb=document.querySelector("#route .stog");
+      if(sb&&sb.getAttribute("aria-expanded")!=="true")sb.click();
+      var db=day.querySelector(".dtog");
+      if(db&&db.getAttribute("aria-expanded")!=="true")db.click();
+      day.scrollIntoView({behavior:"smooth",block:"start"});
+    });
+  }
+})();
+</script>
+</body></html>
