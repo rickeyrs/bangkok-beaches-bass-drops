@@ -639,6 +639,7 @@ section{margin-top:48px}
 .legs,.album,.day,.stay,.reach,#postcards .sbody,#edc .sbody{border-top-left-radius:0;border-top-right-radius:0}
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@600&display=swap">
 <style>
 /* ---- Postcards (added Dec 7, 2026 PT): paper card + flickable photo stack ---- */
 #postcards .cardlist{grid-template-columns:1fr}
@@ -691,6 +692,21 @@ section{margin-top:48px}
   .pc-msg{margin-top:26px}
   .pc-hand{font-size:32px}
 }
+/* Bangkok postcard (Dec 8, 2026): weather panel stands in the photo column until photos come */
+.pc-photos .pc-wx+.pc-stack,.pc-photos .pc-stack+.pc-wx{margin-top:16px}
+.pc-wx{position:relative;border:1.5px dashed rgba(36,64,122,.42);border-radius:6px;padding:14px 16px 12px;color:var(--pblue);background:rgba(255,255,255,.3)}
+.pc-wx-k{font-family:var(--mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#7a6a4a}
+.pc-wx-main{display:flex;align-items:center;gap:16px;margin:8px 0 10px}
+.pc-wx-art{width:84px;height:84px;flex:none;opacity:.85}
+.pc-wx-t{font-family:"Caveat","Bradley Hand","Segoe Print",cursive;font-weight:600;font-size:88px;line-height:.85;color:#22305e}
+.pc-wx-t span{font-size:.38em;vertical-align:.95em;margin-left:2px}
+.pc-wx-rows{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid rgba(80,62,30,.25)}
+.pc-wx-rows div{font-family:"Caveat","Bradley Hand","Segoe Print",cursive;font-size:27px;color:#22305e;padding:6px 0 0;line-height:1.1}
+.pc-wx-rows div+div{border-left:1px solid rgba(80,62,30,.25);padding-left:12px}
+.pc-wx-rows span{display:block;font-family:var(--mono);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#8a7a5a}
+.pc-stamp.bkk .in{background:linear-gradient(170deg,#f7c948 0%,#e58a1f 46%,#1f7a5c 100%)}
+.pc-stamp .th{position:absolute;top:15px;left:5px;font-size:13px;font-weight:600;font-family:"Noto Sans Thai","Thonburi","Leelawadee UI",sans-serif;line-height:1.3}
+@media(min-width:700px){.pc-photos:has(.pc-wx:only-child){align-self:start}}
 @media(prefers-reduced-motion:reduce){.pc-ph{transition:none}}
 </style>
 
@@ -720,6 +736,44 @@ section{margin-top:48px}
   <div class="shead"><h2>Postcards</h2><span class="lbl">Newest first</span></div>
   <p class="intro">Short notes from the road, in their own words.</p>
   <div class="cardlist" id="cards">
+<article class="pc" aria-label="Postcard from Bangkok, Tuesday December 8, 10:30 am">
+  <div class="pc-top"><b>Post card</b><span>Bangkok &middot; Tue Dec 8 &middot; 10:30 am</span></div>
+  <div class="pc-grid">
+    <div class="pc-photos">
+      <div class="pc-wx" role="group" aria-label="Bangkok weather on arrival: 79 degrees Fahrenheit, 88 percent humidity, at 10:30 am">
+        <div class="pc-wx-k">Bangkok weather on arrival</div>
+        <div class="pc-wx-main">
+          <svg class="pc-wx-art" viewBox="0 0 86 86" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round"><circle cx="43" cy="34" r="14" stroke-width="2.2"/><path stroke-width="2" d="M43 8v7M43 53v3M17 34h7M62 34h7M24.6 15.6l5 5M56.4 47.4l2 2M61.4 15.6l-5 5M29.6 47.4l-2 2"/><path stroke-width="2" d="M10 62c5-4 9 4 14 0s9 4 14 0 9 4 14 0 9 4 14 0 9 4 10 1M10 71c5-4 9 4 14 0s9 4 14 0 9 4 14 0 9 4 14 0 9 4 10 1M18 80c5-4 9 4 14 0s9 4 14 0 9 4 14 0 9 4 10 1"/></g></svg>
+          <div class="pc-wx-t">79<span>&deg;F</span></div>
+        </div>
+        <div class="pc-wx-rows">
+          <div><span>Humidity</span>88%</div>
+          <div><span>Local time</span>10:30 am</div>
+        </div>
+      </div>
+    </div>
+    <div class="pc-back">
+      <div class="pc-addr"><div><span>To</span>Everyone back home</div><div><span>From</span>Bangkok</div></div>
+      <div class="pc-post">
+      <div class="pc-stamp bkk" aria-hidden="true"><div class="in"><span class="v">AIR MAIL</span><span class="th">กรุงเทพฯ</span>
+        <svg viewBox="0 0 66 40" preserveAspectRatio="none"><path fill="#fffdf6" fill-opacity=".92" d="M0 40v-6h66v6zM27 34l1-8q5-2 10 0l1 8zM29 26l1-8q3-1.5 6 0l1 8zM30.5 18l1-7q1.5-1 3 0l1 7zM32.3 11L33 3l.7 8zM9 34l1-6q2-1 4 0l1 6zM10.6 28l.7-5q.7-.6 1.4 0l.7 5zM11.8 23l.2-4 .2 4zM51 34l1-6q2-1 4 0l1 6zM52.6 28l.7-5q.7-.6 1.4 0l.7 5zM53.8 23l.2-4 .2 4z"/><circle cx="52" cy="11" r="4" fill="none" stroke="#fffdf6" stroke-width="1.2"/></svg></div></div>
+      <svg class="pc-mark" viewBox="0 0 132 96" aria-hidden="true">
+        <defs><path id="pcRingBKK1" d="M48 48m-32 0a32 32 0 1 1 64 0a32 32 0 1 1-64 0"/></defs>
+        <circle cx="48" cy="48" r="40" fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="48" cy="48" r="25" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <text font-family="ui-monospace,Menlo,monospace" font-size="8.6" letter-spacing="1.6" fill="currentColor"><textPath href="#pcRingBKK1">BANGKOK &#183; BKK &#183; THAILAND &#183;</textPath></text>
+        <text x="48" y="44" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="10" font-weight="700" fill="currentColor">08 DEC</text>
+        <text x="48" y="56" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="8.5" fill="currentColor">2026 10:30</text>
+        <path d="M92 30c6-4 10 4 16 0s10 4 16 0M92 42c6-4 10 4 16 0s10 4 16 0M92 54c6-4 10 4 16 0s10 4 16 0M92 66c6-4 10 4 16 0s10 4 16 0" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      </svg>
+      </div>
+      <div class="pc-msg">
+        <p class="pc-hand">We just touched down in Bangkok!! Temperature is 79&deg;F with 88% humidity at 10:30&nbsp;am.</p>
+        <p class="pc-sig">&mdash; Rickey</p>
+      </div>
+    </div>
+  </div>
+</article>
 <article class="pc" aria-label="Postcard from Hong Kong, Tuesday December 8, 5:51 am">
   <div class="pc-top"><b>Post card</b><span>Hong Kong &middot; Tue Dec 8 &middot; 5:51 am</span></div>
   <div class="pc-grid">
